@@ -1,4 +1,5 @@
 
+import { Link } from 'react-router-dom';
 import './About.css';
 
 function About() {
@@ -6,26 +7,22 @@ function About() {
     {
       icon: '🎯',
       title: 'Practical Learning',
-      description:
-        'Build real-world skills through practical lessons and hands-on projects.'
+      description: 'Build real-world skills through practical lessons and hands-on projects.'
     },
     {
       icon: '👨‍🏫',
       title: 'Expert Guidance',
-      description:
-        'Learn with structured guidance from experienced instructors.'
+      description: 'Learn with structured guidance from experienced instructors.'
     },
     {
       icon: '💻',
       title: 'Modern Skills',
-      description:
-        'Explore skills that are relevant to today’s digital world.'
+      description: 'Explore skills that are relevant to today’s digital world.'
     },
     {
       icon: '🚀',
       title: 'Career Growth',
-      description:
-        'Develop your confidence and prepare for new career opportunities.'
+      description: 'Develop your confidence and prepare for new career opportunities.'
     }
   ];
 
@@ -33,32 +30,25 @@ function About() {
     {
       name: 'John Smith',
       role: 'Web Development Instructor',
-      image:
-        'https://images.unsplash.com/photo-1500648767791-00dcc994a43e'
+      image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e'
     },
     {
       name: 'Sarah Ahmed',
       role: 'Digital Marketing Expert',
-      image:
-        'https://images.unsplash.com/photo-1534528741775-53994a69daeb'
+      image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb'
     },
     {
       name: 'David Khan',
       role: 'Graphic Design Instructor',
-      image:
-        'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d'
+      image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d'
     }
   ];
 
   return (
     <main className="about-page">
-
-      {/* HERO SECTION */}
       <section className="about-hero">
         <div className="about-hero-content">
-          <span className="about-label">
-            ABOUT SKILLNOVA ACADEMY
-          </span>
+          <span className="about-label">ABOUT SKILLNOVA ACADEMY</span>
 
           <h1>
             Empowering People Through
@@ -73,9 +63,9 @@ function About() {
           </p>
 
           <div className="about-hero-buttons">
-            <a href="/courses" className="about-primary-btn">
+            <Link to="/courses" className="about-primary-btn">
               Explore Courses →
-            </a>
+            </Link>
 
             <a href="#our-story" className="about-secondary-btn">
               Discover Our Story
@@ -96,7 +86,6 @@ function About() {
         </div>
       </section>
 
-      {/* OUR STORY */}
       <section className="about-story" id="our-story">
         <div className="story-image">
           <img
@@ -107,7 +96,6 @@ function About() {
 
         <div className="story-content">
           <span className="section-label">OUR STORY</span>
-
           <h2>Learning Today, Leading Tomorrow.</h2>
 
           <p>
@@ -122,13 +110,12 @@ function About() {
             explore new subjects and work towards their goals.
           </p>
 
-          <a href="/courses" className="about-primary-btn">
+          <Link to="/courses" className="about-primary-btn">
             Discover Our Programs →
-          </a>
+          </Link>
         </div>
       </section>
 
-      {/* MISSION AND VISION */}
       <section className="mission-vision">
         <div className="mission-card">
           <span>🎯</span>
@@ -150,13 +137,10 @@ function About() {
         </div>
       </section>
 
-      {/* WHY CHOOSE US */}
       <section className="about-features">
         <div className="about-section-heading">
           <span className="section-label">WHY SKILLNOVA</span>
-
           <h2>Why Choose Our Academy?</h2>
-
           <p>
             We focus on meaningful learning that supports your
             personal and professional development.
@@ -166,10 +150,7 @@ function About() {
         <div className="about-feature-grid">
           {features.map((feature) => (
             <div className="about-feature-card" key={feature.title}>
-              <span className="feature-icon">
-                {feature.icon}
-              </span>
-
+              <span className="feature-icon">{feature.icon}</span>
               <h3>{feature.title}</h3>
               <p>{feature.description}</p>
             </div>
@@ -177,13 +158,10 @@ function About() {
         </div>
       </section>
 
-      {/* OUR INSTRUCTORS */}
       <section className="instructors-section">
         <div className="about-section-heading">
           <span className="section-label">MEET OUR TEAM</span>
-
           <h2>Learn From Experienced Instructors</h2>
-
           <p>
             Meet the people who guide our learners and help them
             develop practical skills for their future.
@@ -194,10 +172,7 @@ function About() {
           {instructors.map((instructor) => (
             <div className="instructor-card" key={instructor.name}>
               <div className="instructor-image">
-                <img
-                  src={instructor.image}
-                  alt={instructor.name}
-                />
+                <img src={instructor.image} alt={instructor.name} />
               </div>
 
               <div className="instructor-info">
@@ -209,10 +184,8 @@ function About() {
         </div>
       </section>
 
-      {/* CALL TO ACTION */}
       <section className="about-cta">
         <span>START YOUR JOURNEY</span>
-
         <h2>Ready to Build Your Future?</h2>
 
         <p>
@@ -220,11 +193,10 @@ function About() {
           towards developing new skills.
         </p>
 
-        <a href="/courses">
+        <Link to="/courses">
           Explore Our Courses →
-        </a>
+        </Link>
       </section>
-
     </main>
   );
 }
