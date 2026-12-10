@@ -1,5 +1,6 @@
 
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import api from '../services/api';
 import './Contact.css';
 
@@ -272,9 +273,9 @@ function Contact() {
           help you move forward.
         </p>
 
-        <a href="/courses">
+        <Link to="/courses">
           Explore Our Courses →
-        </a>
+        </Link>
       </section>
 
     </main>
